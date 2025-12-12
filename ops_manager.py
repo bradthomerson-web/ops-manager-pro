@@ -54,7 +54,7 @@ system_instruction = """
 """
 
 model = genai.GenerativeModel(
-  model_name="gemini-1.5-flash", # Using 1.5 for speed and reliability
+  model_name="gemini-2.5-flash", # Using 1.5 for speed and reliability
   generation_config=generation_config,
   system_instruction=system_instruction,
 )
