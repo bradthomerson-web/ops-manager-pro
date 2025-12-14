@@ -5,7 +5,7 @@ import os
 
 st.set_page_config(page_title="Ops Manager Pro", page_icon="🚛")
 
-st.title("🚛 [Direct Link Logistics] Logistics Command")
+st.title("🚛 [Incident Report Logistics] Logistics Command")
 st.subheader("Automated Logistics Reporting & Compliance")
 
 # Load the key from the cloud secrets
