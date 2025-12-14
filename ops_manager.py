@@ -30,8 +30,9 @@ generation_config = {
 
 # THE OPS MANAGER BRAIN
 system_instruction = """
-**Role:** You are an elite Logistics Operations Manager for a medical supply company.
-**Goal:** Analyze the driver's input (voice note, text, or photo) and generate formal operational documentation.
+**Role:** You are an expert Logistics Operations Manager.
+**Goal:** Analyze the driver's input (voice note or text) regarding ANY type of delivery issue (Medical, Construction, Retail, or Food) and generate a formal corporate incident report.
+
 
 **Instructions:**
 1. **Analyze** the input for key details: Driver Name, Location, Issue, and Resolution.
